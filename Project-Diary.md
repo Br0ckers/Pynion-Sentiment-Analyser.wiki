@@ -38,3 +38,8 @@ Created mockups for search and results webpages.
 Built Flask framework for python. Created webpages with CSS. Created logic to search for text in a css file and to display an output of lines where the searched text was found.
 
 ## Day Three
+Preeti worked on unit testing, while Sundar investigated algorithms for positive/negative sentiment and pulling data from Twitter.
+
+Neil and David investigated taking the search criteria from the index page and rendering the results on the result page. Made changes to page format.
+
+By end of day Sundar had completed the our MVP2 and MVP3 
