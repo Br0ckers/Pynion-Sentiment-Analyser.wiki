@@ -44,6 +44,8 @@ A web page where you can search and it will return a graph/chart displaying the 
 
 Created mockups for search and results webpages.
 
+![alt text](wiki/mockups.JPG)
+
 Built Flask framework for python. Created webpages with CSS. Created logic to search for text in a css file and to display an output of lines where the searched text was found.
 
 ## Day Three
