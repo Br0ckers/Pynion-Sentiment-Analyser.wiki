@@ -62,6 +62,8 @@ Sundar investigated algorithms for positive/negative sentiment and pulling data 
 5. Used redirect function in the main app upon form submit action.
 By end of day Sundar had completed the our MVP2 and MVP3 
 
+![alt text](wiki/Sentiment.png)
+
 ## Day Four
 Sundar
 1. Refactored the code to retrieve api keys from environment variable
