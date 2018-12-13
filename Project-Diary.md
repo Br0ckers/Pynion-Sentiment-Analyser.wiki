@@ -8,9 +8,9 @@ The next question was: something cool and flashy or something that was more conc
 
 We then reviewed lots of options on Machine learning - Pattern recognition, voice recognition, linear regression, deep learning etc. The conclusion: we chose sentiment analysis because:
 
-The data from Twitter was easily available
-There was a range of algorithms of varying complexity we could explore
-The idea of sentiment analysis is easily ported to all kinds of social media and can be applied to most areas of marketing campaigns and evaluating customer feedback.
+1. The data from Twitter was easily available
+2. There was a range of algorithms of varying complexity we could explore
+3. The idea of sentiment analysis is easily ported to all kinds of social media and can be applied to most areas of marketing campaigns and evaluating customer feedback.
 
 Resources used:
 https://elitedatascience.com/machine-learning-projects-for-beginners#social-media
