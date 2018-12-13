@@ -13,3 +13,7 @@ We then reviewed lots of option son Machine learning - Pattern recognition, voic
 1. The data from Twitter was easily available
 2. There was a range of algorithms of varying complexity we could explore
 3. The idea of sentiment analysis is easily ported to all kinds of social media and can be applied to most areas of marketing campaigns and evaluating customer feedback.
+
+TESTING:
+
+Python offer Pytest and UNITTEST both equally popular. We have selected Pytest for Unit testing.
