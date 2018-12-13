@@ -30,3 +30,11 @@ A web page where you can search and it will return more detailed sentiment analy
 
 **MVP5**
 A web page where you can search and it will return a graph/chart displaying the sentiment analysis
+
+## Day Two
+
+Created mockups for search and results webpages.
+
+Built Flask framework for python. Created webpages with CSS. Created logic to search for text in a css file and to display an output of lines where the searched text was found.
+
+## Day Three
