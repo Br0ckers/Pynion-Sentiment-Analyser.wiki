@@ -47,10 +47,17 @@ Created mockups for search and results webpages.
 Built Flask framework for python. Created webpages with CSS. Created logic to search for text in a css file and to display an output of lines where the searched text was found.
 
 ## Day Three
-Preeti worked on unit testing. Python offer Pytest and UNITTEST both equally popular. We have selected Pytest for Unit testing.
 
-Sundar investigated algorithms for positive/negative sentiment and pulling data from Twitter.
+Preeti worked on unit testing. Python offer Pytest and UNITTEST both equally popular. We have selected Pytest for Unit testing.
 
 Neil and David investigated taking the search criteria from the index page and rendering the results on the result page. Made changes to page format.
 
+Sundar investigated algorithms for positive/negative sentiment and pulling data from Twitter.
+1. Twitter api keys generated
+2. sample code to connect to twitter and retrieve tweets completed
+3. Used textblob, an NLTK based library to obtain polarity on tweets
+4. Integrated the console output to flask website - tried using flash method and then session
+5. Used redirect function in the main app upon form submit action.
 By end of day Sundar had completed the our MVP2 and MVP3 
+
+## Day Four
