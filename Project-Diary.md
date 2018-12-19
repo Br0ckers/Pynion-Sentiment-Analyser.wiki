@@ -70,3 +70,16 @@ Sundar
 2. Refactored the code to run the flask app to be accessible by fellow users within same network
 3. Tweaked CSS and HTML UI
 4. Updated the README with more info and instructions
+
+Preeti/Dave
+Setup database to store previous searches so that history can be displayed. We utilised the inbuilt SQL3 functionality that comes with Flask.
+
+## Day Five
+Dave/Neil
+Investigated inclusion of voice recognition utilising Google Cloud Speech-to-Text (https://cloud.google.com/speech-to-text/docs/). We were able to install the required libraries and return an output to a webpage. Next stage is to implement a record button on our homepage, alongside the text search field, and feed the output into the sentiment analyser to display it's analysis on screen.
+
+## Day Six
+Dave/Neil spent time investigating how to incorporate the speech capture into the analyser. Dave/Preeti spent time debugging an issue with saving entries to the database.
+
+## Day Seven
+Dave split html pages out into a base page so we can have banners across all pages and extending the unique layouts to our individual pages. Re-arranged pinion results page so graph and word cloud are displayed in a separate 
